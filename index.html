@@ -847,7 +847,11 @@ var CASES=[
    {h:'Compliance as a design input',p:'Hiring AI is high-risk under the <b>EU AI Act</b> and audit-regulated under <b>NYC Local Law 144</b>, so explainability, recourse and bias auditability shaped the interaction model from day one rather than being added at the end.'}],
   outs:[['10<em>×</em>','Hiring velocity'],['80<em>%</em>','Less screening time'],['40<em>%</em>','Shorter time-to-offer']],
   note:'Also: 85% of candidate queries auto-handled and 25% lower candidate drop-off, live across 100+ enterprise clients.'},
- {key:'exam',n:'02',img:2,tint:'#E6F4EC',href:'Aakash-TestPlayer-casestudy.html',plat:'Web · iOS · Android',
+ {key:'att',n:'02',img:5,tint:'#EFEDE8',href:'Attendance-Revamp-CaseStudy.html',plat:'Web · iOS · Android',
+  m:'PeopleStrong · Design Director · HR Tech',t:'A Calendar-First Attendance &amp; Leave',
+  d:'Attendance and leave rebuilt around one <b>calendar</b>, identical on web and mobile: see the days that need fixing, correct several in one pass, and track every request on the day it belongs to. <b>Shipped to PeopleStrong’s enterprise clients after two rounds of testing.</b>',
+  tags:['Calendar View','Web + Mobile','L1 / L2 Approvals']},
+ {key:'exam',n:'03',img:2,tint:'#E6F4EC',href:'Aakash-TestPlayer-casestudy.html',plat:'Web · iOS · Android',
   m:'Aakash Educational · User Experience Lead · 2020–22 · EdTech',t:'Building India’s At-Home Exam Hall',
   d:'Took the entire examination experience online during COVID for <b>3 lakh+ students</b> — timed tests, server-synced state that never drifts, and rank, percentile &amp; subject-wise analytics across web, iOS and Android.',
   tags:['Test Platform UX','Analytics','Low-bandwidth'],
@@ -864,7 +868,7 @@ var CASES=[
    {h:'The mobile question palette',p:'A full-screen, colour-coded palette adapted from the <b>OMR sheet</b> students already knew, designed for the 5.5" screen most attempts began on.'},
    {h:'Results that become a revision plan',p:'Co-designed with the academic team: <b>rank, percentile, subject breakdown and time per question</b>.',hl:['Highlight','Students began sharing their results on WhatsApp.']}],
   outs:[['39→<em>11%</em>','Mid-test drop-off'],['−74<em>%</em>','Rage-tap events on answer options'],['7<em>+ min</em>','Median result-page dwell, up from under 90 seconds']]},
- {key:'doubt',n:'03',img:3,tint:'#FFEFE3',href:'instant-doubt-solver-case-study.html',plat:'Real-time · Live',
+ {key:'doubt',n:'04',img:3,tint:'#FFEFE3',href:'instant-doubt-solver-case-study.html',plat:'Real-time · Live',
   m:'Aakash Educational · User Experience Lead · 2021–22 · Live Learning',t:'The Instant Doubt Solver (Ask the Faculty)',
   d:'Rebuilt the “raise your hand” moment for remote learners — a <b>real-time</b> doubt-resolution platform with curated FAQ answers, live faculty video, chat and a shared whiteboard, replacing the chaos of WhatsApp groups.',
   tags:['Live Video UX','Real-time','Doubt Resolution'],
@@ -878,7 +882,7 @@ var CASES=[
    cards:[['book','Curated FAQ answers','The fastest path for doubts that have already been answered well.'],['chat','Chat','A structured channel instead of an endless group thread.'],['video','Live faculty video','1:1 and group sessions with screen-sharing when a doubt needs a person.'],['pen','Shared whiteboard','Working through the problem together, the way it happens in class.']]},
   areas:[{h:'In context',p:'Ask the Faculty was one of <b>four flagship products</b> I owned at once at Aakash, alongside online exams and the NEET Preparation App, with <b>6 major releases in 18 months</b> held to a consistent design quality through structured sprints.'}],
   outs:[['4','Flagship products owned at once'],['6','Major releases in 18 months'],['3L<em>+</em>','Students on the platform']]},
- {key:'lets',n:'04',img:4,tint:'#EEF3DA',href:'Letswork-CaseStudy.html',plat:'Mobile · Web · Admin',
+ {key:'lets',n:'05',img:4,tint:'#EEF3DA',href:'Letswork-CaseStudy.html',plat:'Mobile · Web · Admin',
   m:'Letswork Dubai · UX/UI Design Consultant · 2020–21 · PropTech',t:'One Booking Flow for Five Kinds of Space',
   d:'Led end-to-end UX for the UAE’s flexible-workspace platform — unifying co-working, meeting rooms and day offices into one discovery-and-booking flow, now used by <b>80,000+ members across 25 cities</b>.',
   tags:['Mobile App','Booking UX','UAE Market'],
@@ -892,11 +896,7 @@ var CASES=[
   how:{h:'How I worked',p:'(my role as UX/UI consultant)',sub:'Five booking logics, one shape:',
    cards:[['layers','One four-step flow','Coworking check-ins, hourly rooms, day offices, studio rentals and multi-day blocks, adapting per space type.'],['map','Map and list together','A unified discovery surface with five iconographic space-type markers.'],['users','Built for operators','A partner admin with live availability, a one-tap accept/decline queue and occupancy tracking.'],['tag','Pricing in the open','A tiered membership system, Daily to Premium, replacing enquiry-only pricing.']]},
   areas:[{h:'One ecosystem, 100+ screens',p:'A native app, responsive web and a partner admin console, delivered as one coherent ecosystem: <b>mobile-first for iOS/Android</b> and <b>desktop-native for web</b>.'}],
-  outs:[['80<em>k+</em>','Members'],['500<em>+</em>','Workspaces'],['25','Cities across MENA, Europe & South Asia']]},
- {key:'att',n:'05',img:5,tint:'#EFEDE8',soon:true,plat:'Web · iOS · Android',
-  m:'PeopleStrong · UX Design Director · HR Tech',t:'A Calendar-First Attendance &amp; Leave',
-  d:'The whole attendance &amp; leave experience rebuilt around one <b>calendar view</b>, identical on web and mobile — every status readable at a glance, with shift timings, bulk actions and full L1 &amp; L2 approval flows.',
-  tags:['Calendar View','Web + Mobile','L1 / L2 Approvals']}
+  outs:[['80<em>k+</em>','Members'],['500<em>+</em>','Workspaces'],['25','Cities across MENA, Europe & South Asia']]}
 ];
 var LIVE=CASES.filter(function(c){return !c.soon;});
 function caseBy(k){for(var i=0;i<CASES.length;i++)if(CASES[i].key===k)return CASES[i];}
